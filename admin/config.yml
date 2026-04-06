@@ -1,0 +1,24 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+
+collections:
+  - name: "content"
+    label: "Website Content"
+    files:
+      - label: "Home Page"
+        name: "home"
+        file: "content.json"
+        fields:
+          - { label: "Main Title", name: "title", widget: "string" }
+          - { label: "Main Text", name: "text", widget: "text" }
+          - { label: "Main Image", name: "image", widget: "image" }
+          - label: "Promotions"
+            name: "promotions"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "promo_title", widget: "string" }
+              - { label: "Description", name: "promo_text", widget: "text" }
+              - { label: "Image", name: "promo_image", widget: "image" }
